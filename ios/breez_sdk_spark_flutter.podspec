@@ -7,7 +7,7 @@
 #
 Pod::Spec.new do |spec|
   spec.name                = "breez_sdk_spark_flutter"
-  spec.version             = "0.31.0"
+  spec.version             = "0.32.0"
   spec.license             = { :file => '../LICENSE' }
   spec.summary             = "Passkey plugin for the Breez Spark SDK Flutter package"
   spec.homepage            = "https://breez.technology"

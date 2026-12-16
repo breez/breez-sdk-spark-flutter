@@ -1,10 +1,10 @@
 {
-  "base_url": "https://github.com/breez/breez-sdk-spark-flutter/releases/download/v0.31.0/",
+  "base_url": "https://github.com/breez/breez-sdk-spark-flutter/releases/download/v0.32.0/",
   "targets": {
     "aarch64-linux-android": {
       "uniffi:breez_sdk_spark_bindings": {
         "file": "libbreez_sdk_spark_bindings-aarch64-linux-android.so.gz",
-        "sha256": "6d9b13dea159f68cef55ca53c555617414d678937744ea1196812f135409af40"
+        "sha256": "3cb57f900d3f58c53e94bd11f16466a6c5030892c819b73d291ef0afcc08aba7"
       },
       "uniffi:breez_sdk_spark_bindings_dispatch": {
         "file": "libbreez_sdk_spark_bindings_dart_dispatch-aarch64-linux-android.so.gz",
@@ -14,7 +14,7 @@
     "armv7-linux-androideabi": {
       "uniffi:breez_sdk_spark_bindings": {
         "file": "libbreez_sdk_spark_bindings-armv7-linux-androideabi.so.gz",
-        "sha256": "3d0bdee86e4819039e947988f27369e49b2f1fda56da63a8828dd4af86e8150c"
+        "sha256": "c7c996ed4a79f8b8a8ae2d1118f8aa080c6ad8ef61ee93e9af2050e0058c4b8b"
       },
       "uniffi:breez_sdk_spark_bindings_dispatch": {
         "file": "libbreez_sdk_spark_bindings_dart_dispatch-armv7-linux-androideabi.so.gz",
@@ -24,7 +24,7 @@
     "x86_64-linux-android": {
       "uniffi:breez_sdk_spark_bindings": {
         "file": "libbreez_sdk_spark_bindings-x86_64-linux-android.so.gz",
-        "sha256": "d9d7a8971dc96f5d1ef26f00fd41bd17a180cb80c36971274ad68a08dd72d2d0"
+        "sha256": "119a17b262655534f4d2932b0675dea606c595c65a64697baf03eb8bb0deb946"
       },
       "uniffi:breez_sdk_spark_bindings_dispatch": {
         "file": "libbreez_sdk_spark_bindings_dart_dispatch-x86_64-linux-android.so.gz",
@@ -34,7 +34,7 @@
     "aarch64-apple-ios": {
       "uniffi:breez_sdk_spark_bindings": {
         "file": "libbreez_sdk_spark_bindings-aarch64-apple-ios.dylib.gz",
-        "sha256": "30fb128c26b98d3ef2ac95273c813c6a4fc94aa7574cd1414d8c7f5acb4b3da6"
+        "sha256": "e510fda746020314681fc192fb3d1666d219d24b5fa98e1b559f2deceaa70c37"
       },
       "uniffi:breez_sdk_spark_bindings_dispatch": {
         "file": "libbreez_sdk_spark_bindings_dart_dispatch-aarch64-apple-ios.dylib.gz",
@@ -44,7 +44,7 @@
     "aarch64-apple-ios-sim": {
       "uniffi:breez_sdk_spark_bindings": {
         "file": "libbreez_sdk_spark_bindings-aarch64-apple-ios-sim.dylib.gz",
-        "sha256": "b04a80bb90c525e8dba823f58a1949cd2e60151cdb519de6b4f00c6e3891bd2e"
+        "sha256": "11d7a17fec5236e7426689286d01956212fdcac83ad7ff7d7c721bd9e3c1ce56"
       },
       "uniffi:breez_sdk_spark_bindings_dispatch": {
         "file": "libbreez_sdk_spark_bindings_dart_dispatch-aarch64-apple-ios-sim.dylib.gz",
@@ -54,7 +54,7 @@
     "x86_64-apple-ios": {
       "uniffi:breez_sdk_spark_bindings": {
         "file": "libbreez_sdk_spark_bindings-x86_64-apple-ios.dylib.gz",
-        "sha256": "e773abd379c8eb023515ea3aa75816aac03d73cbebe7bae32c6bef5b187ffcb4"
+        "sha256": "b1e0d4bc59688fc855744ee45bb5ad60accc157e167b9aee0fe979ea6dabefa2"
       },
       "uniffi:breez_sdk_spark_bindings_dispatch": {
         "file": "libbreez_sdk_spark_bindings_dart_dispatch-x86_64-apple-ios.dylib.gz",
@@ -64,7 +64,7 @@
     "aarch64-apple-darwin": {
       "uniffi:breez_sdk_spark_bindings": {
         "file": "libbreez_sdk_spark_bindings-aarch64-apple-darwin.dylib.gz",
-        "sha256": "9386928daa444c81e58b8e19e1536883917f91c5181a2fa88f64e921418f4512"
+        "sha256": "a44c6b1cf128d1f2d48a40fbd7117f2146af39a4fd7e5955f90bbda1adf72b43"
       },
       "uniffi:breez_sdk_spark_bindings_dispatch": {
         "file": "libbreez_sdk_spark_bindings_dart_dispatch-aarch64-apple-darwin.dylib.gz",
@@ -74,7 +74,7 @@
     "x86_64-apple-darwin": {
       "uniffi:breez_sdk_spark_bindings": {
         "file": "libbreez_sdk_spark_bindings-x86_64-apple-darwin.dylib.gz",
-        "sha256": "c718a29c82e04e0efb0b0cc0054d0d8643806def26cab57eb577f9225ed0bd1c"
+        "sha256": "09368952238c0ef2c1e35dfe9f972dcf321302f0b7f3577c25b5b15dc2b978ed"
       },
       "uniffi:breez_sdk_spark_bindings_dispatch": {
         "file": "libbreez_sdk_spark_bindings_dart_dispatch-x86_64-apple-darwin.dylib.gz",
