@@ -1,0 +1,85 @@
+{
+  "base_url": "https://github.com/breez/breez-sdk-spark-flutter/releases/download/v0.31.0/",
+  "targets": {
+    "aarch64-linux-android": {
+      "uniffi:breez_sdk_spark_bindings": {
+        "file": "libbreez_sdk_spark_bindings-aarch64-linux-android.so.gz",
+        "sha256": "6d9b13dea159f68cef55ca53c555617414d678937744ea1196812f135409af40"
+      },
+      "uniffi:breez_sdk_spark_bindings_dispatch": {
+        "file": "libbreez_sdk_spark_bindings_dart_dispatch-aarch64-linux-android.so.gz",
+        "sha256": "e884e7cc7773e0b4bde90ab281758490dfc796b5de169897acbd157e74e3b971"
+      }
+    },
+    "armv7-linux-androideabi": {
+      "uniffi:breez_sdk_spark_bindings": {
+        "file": "libbreez_sdk_spark_bindings-armv7-linux-androideabi.so.gz",
+        "sha256": "3d0bdee86e4819039e947988f27369e49b2f1fda56da63a8828dd4af86e8150c"
+      },
+      "uniffi:breez_sdk_spark_bindings_dispatch": {
+        "file": "libbreez_sdk_spark_bindings_dart_dispatch-armv7-linux-androideabi.so.gz",
+        "sha256": "17fcba386a9f20f0a0ea4ac655de9a56f0ac4bad2a30da117dcd02125714fc4c"
+      }
+    },
+    "x86_64-linux-android": {
+      "uniffi:breez_sdk_spark_bindings": {
+        "file": "libbreez_sdk_spark_bindings-x86_64-linux-android.so.gz",
+        "sha256": "d9d7a8971dc96f5d1ef26f00fd41bd17a180cb80c36971274ad68a08dd72d2d0"
+      },
+      "uniffi:breez_sdk_spark_bindings_dispatch": {
+        "file": "libbreez_sdk_spark_bindings_dart_dispatch-x86_64-linux-android.so.gz",
+        "sha256": "b6760dd73910f2ea49195e0cd55cba238b673a963622d58f1d63d9c22e66c7ad"
+      }
+    },
+    "aarch64-apple-ios": {
+      "uniffi:breez_sdk_spark_bindings": {
+        "file": "libbreez_sdk_spark_bindings-aarch64-apple-ios.dylib.gz",
+        "sha256": "30fb128c26b98d3ef2ac95273c813c6a4fc94aa7574cd1414d8c7f5acb4b3da6"
+      },
+      "uniffi:breez_sdk_spark_bindings_dispatch": {
+        "file": "libbreez_sdk_spark_bindings_dart_dispatch-aarch64-apple-ios.dylib.gz",
+        "sha256": "1d5769199ec2ecbae5b3069ff30639e68b645476ca940f2f580c8248864b6780"
+      }
+    },
+    "aarch64-apple-ios-sim": {
+      "uniffi:breez_sdk_spark_bindings": {
+        "file": "libbreez_sdk_spark_bindings-aarch64-apple-ios-sim.dylib.gz",
+        "sha256": "b04a80bb90c525e8dba823f58a1949cd2e60151cdb519de6b4f00c6e3891bd2e"
+      },
+      "uniffi:breez_sdk_spark_bindings_dispatch": {
+        "file": "libbreez_sdk_spark_bindings_dart_dispatch-aarch64-apple-ios-sim.dylib.gz",
+        "sha256": "99fc3db8a100aec2b92144cc78288a00b3aaddb321e4fcc9ae5ddffece02bbe5"
+      }
+    },
+    "x86_64-apple-ios": {
+      "uniffi:breez_sdk_spark_bindings": {
+        "file": "libbreez_sdk_spark_bindings-x86_64-apple-ios.dylib.gz",
+        "sha256": "e773abd379c8eb023515ea3aa75816aac03d73cbebe7bae32c6bef5b187ffcb4"
+      },
+      "uniffi:breez_sdk_spark_bindings_dispatch": {
+        "file": "libbreez_sdk_spark_bindings_dart_dispatch-x86_64-apple-ios.dylib.gz",
+        "sha256": "cc4c83a5cdbdd8d48dbcdee21613f7718a39f33e349e90831e9b8148f15d2dc7"
+      }
+    },
+    "aarch64-apple-darwin": {
+      "uniffi:breez_sdk_spark_bindings": {
+        "file": "libbreez_sdk_spark_bindings-aarch64-apple-darwin.dylib.gz",
+        "sha256": "9386928daa444c81e58b8e19e1536883917f91c5181a2fa88f64e921418f4512"
+      },
+      "uniffi:breez_sdk_spark_bindings_dispatch": {
+        "file": "libbreez_sdk_spark_bindings_dart_dispatch-aarch64-apple-darwin.dylib.gz",
+        "sha256": "206fbfb8de7b85bb962d8d93e3c8d90d0d1ba90cf20ef957890da2cfdcedee85"
+      }
+    },
+    "x86_64-apple-darwin": {
+      "uniffi:breez_sdk_spark_bindings": {
+        "file": "libbreez_sdk_spark_bindings-x86_64-apple-darwin.dylib.gz",
+        "sha256": "c718a29c82e04e0efb0b0cc0054d0d8643806def26cab57eb577f9225ed0bd1c"
+      },
+      "uniffi:breez_sdk_spark_bindings_dispatch": {
+        "file": "libbreez_sdk_spark_bindings_dart_dispatch-x86_64-apple-darwin.dylib.gz",
+        "sha256": "a7c61e7cb537236cb40dc1eb0f38c76d59bdcd19fd44a6b30d2159850276eb3b"
+      }
+    }
+  }
+}
